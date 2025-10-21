@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Todo Lite</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>Todo Lite - Renee</h1>
+    </header>
+    <main>
+      <form id="todo-form" autocomplete="off">
+        <label for="todo-input" class="visually-hidden">Add a task</label>
+        <input id="todo-input" type="text" placeholder="What needs to be done?" maxlength="200">
+        <button type="button" id="add-btn">Add</button>
+      </form>
+      <ul id="todo-list" class="todo-list"></ul>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
